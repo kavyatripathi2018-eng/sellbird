@@ -1,0 +1,215 @@
+{
+  "note": "Everything here is invented for the demo. The .example domains can't be registered.",
+  "company": {
+    "name": "Northlane Software",
+    "website": "https://northlane.example",
+    "sender_name": "Riya",
+    "sender_role": "Partnerships",
+    "about": "Northlane Software is a 14-person software company in Pune, started in 2021. We make small, focused tools for businesses that don't have an IT department.\nOur customers are independent clinics, salons and shops with one to ten locations. Most of them were running on phone calls, paper registers and Excel before they found us.\nWe set everything up ourselves, usually within a week, and a real person answers support messages on WhatsApp from 8am to 9pm.\nIn our 2025 customer survey, clinics using FrontDesk reported 31% fewer missed appointments after three months. Shops using StockPilot cut stockouts by about a quarter in their first season.\nWe don't do long contracts. Every plan is monthly and can be cancelled any time. We are not the right choice for hospitals or national chains that need custom integrations.\nWe like to be direct and friendly. No jargon."
+  },
+  "products": [
+    {
+      "name": "FrontDesk",
+      "description": "Online appointment booking for clinics and salons. Patients book, move or cancel from a link on the website or WhatsApp, at any hour. Sends reminders automatically and fills cancelled slots from a waiting list.",
+      "pricing": "Rs 2,499 per location per month",
+      "offer": "a free booking page set up with their own services and hours, theirs to test for two weeks",
+      "notes": "Works beside an existing patient records system. Not a records system itself. Best for places taking 15 or more appointments a day."
+    },
+    {
+      "name": "StockPilot",
+      "description": "Stock forecasting for shops and small online brands. Reads sales history from the billing system or Shopify, predicts what will run out and when, and writes a suggested purchase order every Monday.",
+      "pricing": "Rs 3,999 per month for up to 5 locations",
+      "offer": "a free forecast of the 20 items most likely to run out in the next month, from their own sales data",
+      "notes": "Needs at least six months of sales history. Best for shops with 200 or more products. No use to a business that only sells services."
+    }
+  ],
+  "prospects": [
+    {
+      "name": "Brightsmile Dental Studio",
+      "slug": "brightsmile",
+      "industry": "Dental clinic",
+      "employees": 18,
+      "location": "Pune",
+      "contact_name": "Meera Kulkarni",
+      "contact_role": "Practice owner",
+      "pages": [
+        "index",
+        "news",
+        "careers"
+      ],
+      "website": "https://brightsmile.example"
+    },
+    {
+      "name": "Oakleaf Physiotherapy",
+      "slug": "oakleaf",
+      "industry": "Physiotherapy clinic",
+      "employees": 9,
+      "location": "Mumbai",
+      "contact_name": "Farhan Sheikh",
+      "contact_role": "Clinic manager",
+      "pages": [
+        "index",
+        "about"
+      ],
+      "website": "https://oakleaf.example"
+    },
+    {
+      "name": "Sunrise Multispeciality Hospital",
+      "slug": "sunrise",
+      "industry": "Hospital",
+      "employees": 850,
+      "location": "Nagpur",
+      "contact_name": "Anil Deshpande",
+      "contact_role": "Chief information officer",
+      "pages": [
+        "index"
+      ],
+      "website": "https://sunrise.example"
+    },
+    {
+      "name": "Kesar & Co. Home Textiles",
+      "slug": "kesar",
+      "industry": "Home textiles retailer",
+      "employees": 34,
+      "location": "Jaipur",
+      "contact_name": "Nandini Kesar",
+      "contact_role": "Founder",
+      "pages": [
+        "index",
+        "blog",
+        "careers"
+      ],
+      "website": "https://kesar.example"
+    },
+    {
+      "name": "Tiny Trunk Toys",
+      "slug": "tinytrunk",
+      "industry": "Online toy shop",
+      "employees": 12,
+      "location": "Bengaluru",
+      "contact_name": "Joseph Mathew",
+      "contact_role": "Co-founder",
+      "pages": [
+        "index",
+        "press"
+      ],
+      "website": "https://tinytrunk.example"
+    },
+    {
+      "name": "Glow & Co. Salon",
+      "slug": "glow",
+      "industry": "Hair and beauty salon",
+      "employees": 22,
+      "location": "Hyderabad",
+      "contact_name": "Sana Mirza",
+      "contact_role": "Owner",
+      "pages": [
+        "index",
+        "offers"
+      ],
+      "website": "https://glow.example"
+    },
+    {
+      "name": "Harbour Legal Associates",
+      "slug": "harbour",
+      "industry": "Law firm",
+      "employees": 26,
+      "location": "Chennai",
+      "contact_name": "Vikram Iyer",
+      "contact_role": "Managing partner",
+      "pages": [
+        "index",
+        "insights"
+      ],
+      "website": "https://harbour.example"
+    },
+    {
+      "name": "Greenbasket Organics",
+      "slug": "greenbasket",
+      "industry": "Organic grocery shop",
+      "employees": 15,
+      "location": "Pune",
+      "contact_name": "Tara Joshi",
+      "contact_role": "Store manager",
+      "pages": [
+        "index",
+        "notice"
+      ],
+      "website": "https://greenbasket.example"
+    }
+  ],
+  "replies": [
+    {
+      "product": "FrontDesk",
+      "prospect": "brightsmile",
+      "body": "This sounds useful, we do lose people on Monday mornings. How does the two week test work?",
+      "expected": "interested"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "brightsmile",
+      "body": "Can you call me Thursday after 4? Easier to talk than type.",
+      "expected": "meeting_request"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "oakleaf",
+      "body": "Does it work with the records software we already have, or would we have to move everything?",
+      "expected": "question"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "glow",
+      "body": "2,499 for each salon is a lot when Instagram messages are free. Not sure I see it.",
+      "expected": "objection"
+    },
+    {
+      "product": "StockPilot",
+      "prospect": "kesar",
+      "body": "Good timing honestly. Yes please send the forecast, I can export sales from Shopify tonight.",
+      "expected": "interested"
+    },
+    {
+      "product": "StockPilot",
+      "prospect": "tinytrunk",
+      "body": "We are in the middle of opening the Kochi shop. Write to me again in May.",
+      "expected": "not_now"
+    },
+    {
+      "product": "StockPilot",
+      "prospect": "tinytrunk",
+      "body": "I don't look after stock any more. Please speak to Leena, our operations lead.",
+      "expected": "referral"
+    },
+    {
+      "product": "StockPilot",
+      "prospect": "greenbasket",
+      "body": "No thanks, we're all set.",
+      "expected": "not_interested"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "harbour",
+      "body": "Take me off your list please.",
+      "expected": "unsubscribe"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "sunrise",
+      "body": "I am out of the office until 14 January with limited access to email. For urgent matters contact the IT helpdesk.",
+      "expected": "out_of_office"
+    },
+    {
+      "product": "StockPilot",
+      "prospect": "kesar",
+      "body": "We tried a forecasting tool two years ago and the numbers were rubbish. Why would yours be any better?",
+      "expected": "objection"
+    },
+    {
+      "product": "FrontDesk",
+      "prospect": "oakleaf",
+      "body": "Interesting, but I need to check with the owner first. Could you send something short I can forward?",
+      "expected": "interested"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"ok":true,"waiting_for":"Ollama is not reachable at http://127.0.0.1:9. Start the Ollama app (or run 'ollama serve') and Harvey will carry on."}{"ok":true,"waiting_for":"Ollama is not reachable at http://127.0.0.1:9. Start the Ollama app (or run 'ollama serve') and Harvey will carry on."}{"scored":8,"skipped":[]}
+"label":"Business profile","status":"queued"
+"label":"Research: Brightsmile Dental Studio","status":"queued"
+"label":"Buying signals: Brightsmile Dental Studio","status":"queued"
+"label":"Problem statement: Brightsmile Dental Studio","status":"queued"
+"label":"Score: Brightsmile Dental Studio","status":"queued"
+"label":"Email: Brightsmile Dental Studio","status":"queued"

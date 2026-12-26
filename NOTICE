@@ -1,3 +1,12 @@
+Harvey (local version)
+
+This is a modified version of Sellbird, formerly Harvey, from
+https://github.com/ethanplusai/harvey, changed in December 2026 to run on a
+local model with no paid services. docs/TECHNICAL.md lists the changes. It is
+licensed under AGPL-3.0-only, like the original. The original notice follows.
+
+--------------------------------------------------------------------------------
+
 Sellbird (formerly Harvey)
 Copyright (C) 2026 Voyage Studios LLC, doing business as Sellbird, and the Sellbird contributors
 

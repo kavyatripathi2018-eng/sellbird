@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvey</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<div class="frame">
+<div class="shell">
+  <header class="brandrow">
+    <a class="brandbtn" href="#overview"><span class="logo">Harvey</span></a>
+    <a class="engine" href="#system" style="text-decoration:none"><span class="status-dot" id="dot"></span><span id="engine">Checking the model</span></a>
+    <div class="tools">
+      <span id="offline-tag"></span>
+      <label class="muted" for="product">Selling</label>
+      <select class="form-input" id="product"></select>
+    </div>
+  </header>
+  <main class="content"><div class="inner" id="page"></div></main>
+  <nav class="navlist" id="nav" aria-label="Main"></nav>
+</div>
+</div>
+<dialog id="dialog"></dialog>
+</body>
+</html>

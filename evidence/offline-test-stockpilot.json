@@ -1,0 +1,800 @@
+{
+  "passed": true,
+  "ran_at": "2026-12-26 21:38",
+  "internet_at_start": "connected (blocked in process)",
+  "block_verified": true,
+  "outside_connections": [],
+  "product": "StockPilot",
+  "model": "qwen3:4b-instruct",
+  "hardware": {
+    "os": "Windows 11",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "cores": 14,
+    "threads": 20,
+    "ram_gb": 15.7,
+    "gpus": [],
+    "ram_free_gb": 1.4
+  },
+  "steps": [
+    {
+      "step": "1. Business profile",
+      "ok": true,
+      "seconds": 30.6,
+      "error": "",
+      "output": {
+        "customers": "Independent clinics, salons, and shops with 1 to 10 locations that previously relied on phone calls, paper registers, and Excel.",
+        "differentiators": [
+          "Set everything up ourselves in a week",
+          "Real person answers support on WhatsApp 8am–9pm",
+          "No long contracts — monthly, cancel anytime",
+          "Direct and friendly, no jargon"
+        ],
+        "proof_points": [
+          "Clinics using FrontDesk reported 31% fewer missed appointments after three months",
+          "Shops using StockPilot cut stockouts by about a quarter in their first season"
+        ],
+        "summary": "Northlane Software builds simple, focused tools for small businesses without IT departments. We help clinics and shops manage appointments and stock efficiently — with no jargon, no long contracts, and real-time support. FrontDesk helps clinics and salons reduce missed appointments by 31% with automated booking and reminders. StockPilot cuts stockouts by 25% by predicting runs and suggesting orders based on sales history. We set up everything in a week and offer free trials to test.",
+        "tone": "Direct and friendly, no jargon.",
+        "value_propositions": [
+          "FrontDesk: Patients book, move, or cancel appointments anytime via a link on website or WhatsApp; automated reminders and waiting list fill cancelled slots",
+          "StockPilot: Predicts which products will run out and suggests purchase orders every Monday, based on sales history; helps shops avoid stockouts"
+        ]
+      }
+    },
+    {
+      "step": "2. Product-specific ICP",
+      "ok": true,
+      "seconds": 31.3,
+      "error": "",
+      "output": {
+        "buyer_roles": [
+          "Store Manager",
+          "Operations Manager",
+          "Shop Owner"
+        ],
+        "disqualifiers": [
+          "Businesses that only sell services",
+          "Businesses with fewer than 200 products",
+          "Businesses with less than six months of sales history"
+        ],
+        "industries": [
+          "Bakery",
+          "Clothing Store",
+          "Home Goods Shop",
+          "Pet Supply Store",
+          "Small Electronics Retailer"
+        ],
+        "max_employees": 50,
+        "min_employees": 5,
+        "pains": [
+          "Running out of stock and losing sales",
+          "Manual inventory tracking with spreadsheets",
+          "No visibility into which items will sell out next",
+          "Overstocking expensive items due to poor forecasting"
+        ],
+        "signal_priority": {
+          "AD_SPEND": 2,
+          "ALREADY_SOLVED": 0,
+          "CLOSING": 3,
+          "COST_CUTTING": 0,
+          "DEADLINE": 3,
+          "EXPANSION": 3,
+          "FUNDING": 1,
+          "HIRING": 2,
+          "LEADERSHIP": 2,
+          "MANUAL_WORK": 3,
+          "PAIN": 3,
+          "TOOL_CHANGE": 2
+        },
+        "summary": "The ideal customer is a store manager at a bakery or home goods shop with 5 to 50 employees who manually tracks inventory using spreadsheets and frequently run out of key items, needing StockPilot to automate forecasts and prevent stockouts."
+      }
+    },
+    {
+      "step": "3. Prospect research from saved pages",
+      "ok": true,
+      "seconds": 116.8,
+      "error": "",
+      "output": {
+        "Kesar & Co. Home Textiles": {
+          "how_they_work_today": "Kesar & Co. Home Textiles sells block-printed bedsheets, quilts, and table linen in over 600 designs through three physical shops and an online store, and currently manages inventory manually via spreadsheets.",
+          "overview": "Kesar & Co. Home Textiles is a home textiles retailer based in Jaipur that sells block-printed bedding and linens in over 600 designs through three shops and online, with a history of running out of popular items during peak seasons like Diwali.",
+          "unknowns": [
+            "How much sales history they have stored",
+            "Whether they have already tried any inventory tools",
+            "What their current inventory management workflow looks like in detail"
+          ],
+          "useful_facts": [
+            {
+              "evidence_id": "E1",
+              "why_it_matters": "Highlights the product offering, showing a wide range of designs that could benefit from forecasting to avoid stockouts."
+            },
+            {
+              "evidence_id": "E2",
+              "why_it_matters": "Confirms the scale of product range, which aligns with StockPilot's requirement of 200+ products, making it a suitable fit."
+            },
+            {
+              "evidence_id": "E3",
+              "why_it_matters": "Shows a recurring stockout issue with the Indigo Vine quilt, indicating a need for proactive forecasting to prevent such losses."
+            },
+            {
+              "evidence_id": "E6",
+              "why_it_matters": "Demonstrates a past failure to restock in time during Diwali, highlighting a key pain point that StockPilot can solve by predicting demand before the rush."
+            },
+            {
+              "evidence_id": "E7",
+              "why_it_matters": "Indicates a strategic shift toward planning ahead, which aligns with StockPilot’s value proposition of pre-emptive restocking."
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Block-printed textiles from Jaipur",
+              "url": "https://kesar.example/",
+              "id": "E1"
+            },
+            {
+              "text": "Bedsheets, quilts and table linen in more than 600 designs, sold in our three shops and online.",
+              "url": "https://kesar.example/",
+              "id": "E2"
+            },
+            {
+              "text": "The Indigo Vine quilt is sold out again.",
+              "url": "https://kesar.example/",
+              "id": "E3"
+            },
+            {
+              "text": "We are sorry for the delay, and new stock should arrive in four weeks.",
+              "url": "https://kesar.example/",
+              "id": "E4"
+            },
+            {
+              "text": "Free delivery across India on orders above Rs 2,000.",
+              "url": "https://kesar.example/",
+              "id": "E5"
+            },
+            {
+              "text": "Last Diwali our ten best sellers ran out in the first week, and we could not restock before the festive season ended.",
+              "url": "https://kesar.example/blog",
+              "id": "E6"
+            },
+            {
+              "text": "This year we want to plan our printing orders before the festive rush, not during it.",
+              "url": "https://kesar.example/blog",
+              "id": "E7"
+            },
+            {
+              "text": "We are looking for an inventory planner to take over the stock spreadsheets that Nandini has kept herself until now.",
+              "url": "https://kesar.example/careers",
+              "id": "E8"
+            },
+            {
+              "text": "Tools detected in the page code: Shopify.",
+              "url": "https://kesar.example/",
+              "id": "E9"
+            },
+            {
+              "text": "No online booking link or widget was found in the page code.",
+              "url": "https://kesar.example/",
+              "id": "E10"
+            }
+          ]
+        },
+        "Harbour Legal Associates": {
+          "how_they_work_today": "Harbour Legal Associates provides legal advice on shipping, customs, and commercial disputes for exporters and freight companies, with experienced partners who have argued before the Madras High Court for over 25 years, and new clients are introduced through referrals with first meetings arranged by the partner's assistant.",
+          "overview": "Harbour Legal Associates is a law firm in Chennai specializing in legal advice for exporters and freight companies, particularly in shipping, customs, and commercial disputes.",
+          "unknowns": [
+            "Do they have a billing system or Shopify integration that StockPilot could use?"
+          ],
+          "useful_facts": [
+            {
+              "evidence_id": "E1",
+              "why_it_matters": "Shows they deal with shipping and customs, which are areas where StockPilot's forecasting could be relevant if they manage inventory for physical goods."
+            },
+            {
+              "evidence_id": "E2",
+              "why_it_matters": "Demonstrates long-standing expertise, indicating reliability and trustworthiness, which may be important for a business considering inventory forecasting tools."
+            },
+            {
+              "evidence_id": "E3",
+              "why_it_matters": "Highlights client acquisition through referrals, suggesting they may have stable, repeat business that could benefit from inventory planning."
+            },
+            {
+              "evidence_id": "E4",
+              "why_it_matters": "Indicates they provide specific guidance on customs penalties, which may relate to inventory or logistics management, making StockPilot’s forecasting potentially useful for managing supply chains."
+            },
+            {
+              "evidence_id": "E5",
+              "why_it_matters": "Confirms no online booking or widget exists, suggesting they may not have a digital sales or inventory system currently, which could mean they are not using tools like Shopify or billing systems that StockPilot requires."
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Advice on shipping, customs and commercial disputes for exporters and freight companies.",
+              "url": "https://harbour.example/",
+              "id": "E1"
+            },
+            {
+              "text": "Our partners have argued before the Madras High Court for over 25 years.",
+              "url": "https://harbour.example/",
+              "id": "E2"
+            },
+            {
+              "text": "New clients are introduced by referral, and first meetings are arranged by the partner's assistant.",
+              "url": "https://harbour.example/",
+              "id": "E3"
+            },
+            {
+              "text": "Our note on the changes to customs penalties explains what exporters should check before shipping.",
+              "url": "https://harbour.example/insights",
+              "id": "E4"
+            },
+            {
+              "text": "No online booking link or widget was found in the page code.",
+              "url": "https://harbour.example/",
+              "id": "E5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "4. Buying-signal classification",
+      "ok": true,
+      "seconds": 27.7,
+      "error": "",
+      "output": {
+        "Kesar & Co. Home Textiles": {
+          "signals": [
+            {
+              "evidence_id": "E8",
+              "reason": "Kesar & Co. is looking to hire an inventory planner to take over manual spreadsheet work, indicating a need for a dedicated tool to manage stock forecasting.",
+              "strength": 2,
+              "type": "MANUAL_WORK",
+              "found_by": "model",
+              "quote": "We are looking for an inventory planner to take over the stock spreadsheets that Nandini has kept herself until now.",
+              "url": "https://kesar.example/careers"
+            },
+            {
+              "evidence_id": "E6",
+              "reason": "In the past, the business ran out of top-selling items during Diwali, showing a clear pain point in inventory planning that StockPilot can solve.",
+              "strength": 3,
+              "type": "PAIN",
+              "found_by": "model",
+              "quote": "Last Diwali our ten best sellers ran out in the first week, and we could not restock before the festive season ended.",
+              "url": "https://kesar.example/blog"
+            },
+            {
+              "evidence_id": "E7",
+              "reason": "The business wants to plan printing orders before the festive rush, indicating a need for proactive forecasting, which StockPilot provides.",
+              "strength": 3,
+              "type": "DEADLINE",
+              "found_by": "model",
+              "quote": "This year we want to plan our printing orders before the festive rush, not during it.",
+              "url": "https://kesar.example/blog"
+            },
+            {
+              "type": "PAIN",
+              "evidence_id": "E3",
+              "strength": 1,
+              "reason": "matched a keyword pattern",
+              "found_by": "rule",
+              "quote": "The Indigo Vine quilt is sold out again.",
+              "url": "https://kesar.example/"
+            },
+            {
+              "type": "PAIN",
+              "evidence_id": "E4",
+              "strength": 1,
+              "reason": "matched a keyword pattern",
+              "found_by": "rule",
+              "quote": "We are sorry for the delay, and new stock should arrive in four weeks.",
+              "url": "https://kesar.example/"
+            }
+          ]
+        },
+        "Harbour Legal Associates": {
+          "signals": []
+        }
+      }
+    },
+    {
+      "step": "5. Problem statements",
+      "ok": true,
+      "seconds": 40.5,
+      "error": "",
+      "output": {
+        "Kesar & Co. Home Textiles": {
+          "confidence": "high",
+          "consequence": "They lose sales during peak seasons like Diwali because key items run out quickly and restocking happens too late.",
+          "evidence_ids": [
+            "E6",
+            "E7",
+            "E8"
+          ],
+          "how_we_help": "StockPilot reads sales history from Shopify, predicts what will run out and when, and writes a suggested purchase order every Monday.",
+          "problem": "Kesar & Co. Home Textiles frequently run out of popular items like the Indigo Vine quilt, especially during peak seasons such as Diwali, due to poor inventory planning."
+        },
+        "Harbour Legal Associates": {
+          "confidence": "low",
+          "consequence": "They lose sales when they run out of essential products due to poor inventory management.",
+          "evidence_ids": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ],
+          "how_we_help": "StockPilot reads sales history and predicts which items will run out next, writing a suggested purchase order every Monday to prevent stockouts.",
+          "problem": "Harbour Legal Associates likely lacks visibility into which of their products will sell out next, leading to inventory shortages and lost sales."
+        }
+      }
+    },
+    {
+      "step": "6. Personalised email",
+      "ok": true,
+      "seconds": 13.5,
+      "error": "",
+      "output": {
+        "subject": "StockPilot for Kesar & Co",
+        "body": "Hi Nandini,\n\nI saw that your ten best sellers ran out during last year's Diwali.\nThat likely costs you sales during peak seasons.\nWe help shops with 200+ products forecast stock runs and write purchase orders.\nWould you like a free forecast of your 20 most likely to run out in the next month?\n\nRiya\nNorthlane Software",
+        "issues": [],
+        "attempts": 1
+      }
+    },
+    {
+      "step": "7. Prospect scoring",
+      "ok": true,
+      "seconds": 33.1,
+      "error": "",
+      "output": {
+        "Kesar & Co. Home Textiles": {
+          "total": 89,
+          "tier": "hot",
+          "parts": [
+            {
+              "name": "Industry",
+              "points": 20,
+              "max": 20,
+              "note": "closest to \"Clothing Store\""
+            },
+            {
+              "name": "Company size",
+              "points": 10,
+              "max": 10,
+              "note": "34 people, inside 5 to 50"
+            },
+            {
+              "name": "Contact",
+              "points": 6,
+              "max": 10,
+              "note": "closest to \"Shop Owner\""
+            },
+            {
+              "name": "Buying signals",
+              "points": 35,
+              "max": 35,
+              "note": "Manual process, Problem stated, Deadline"
+            },
+            {
+              "name": "Model's judgement",
+              "points": 18,
+              "max": 25,
+              "note": "They have a manual inventory process, frequently run out of key items during peak seasons, and explicitly want to plan restocks in advance, aligning with StockPilot's core value proposition."
+            }
+          ],
+          "provisional": false,
+          "against": "Unknown whether Kesar & Co. has at least six months of sales history or 200+ products; no explicit mention of product count or sales data duration."
+        },
+        "Harbour Legal Associates": {
+          "total": 22,
+          "tier": "low",
+          "parts": [
+            {
+              "name": "Industry",
+              "points": 8,
+              "max": 20,
+              "note": "closest to \"Small Electronics Retailer\""
+            },
+            {
+              "name": "Company size",
+              "points": 10,
+              "max": 10,
+              "note": "26 people, inside 5 to 50"
+            },
+            {
+              "name": "Contact",
+              "points": 4,
+              "max": 10,
+              "note": "closest to \"Operations Manager\""
+            },
+            {
+              "name": "Buying signals",
+              "points": 0,
+              "max": 35,
+              "note": "none that matter for this product"
+            },
+            {
+              "name": "Model's judgement",
+              "points": 0,
+              "max": 25,
+              "note": "Unknown"
+            }
+          ],
+          "provisional": false,
+          "against": "Harbour Legal Associates is a law firm, not a shop or online brand that sells physical products, and therefore does not sell goods that can run out—making StockPilot irrelevant to their operations."
+        }
+      }
+    },
+    {
+      "step": "8. Reply classification",
+      "ok": true,
+      "seconds": 161.8,
+      "error": "",
+      "output": {
+        "correct": 10,
+        "of": 12,
+        "replies": [
+          {
+            "reply": "This sounds useful, we do lose people on Monday mornings. How does the two week test work?",
+            "expected": "interested",
+            "got": "question"
+          },
+          {
+            "reply": "Can you call me Thursday after 4? Easier to talk than type.",
+            "expected": "meeting_request",
+            "got": "meeting_request"
+          },
+          {
+            "reply": "Does it work with the records software we already have, or would we have to move everything?",
+            "expected": "question",
+            "got": "question"
+          },
+          {
+            "reply": "2,499 for each salon is a lot when Instagram messages are free. Not sure I see it.",
+            "expected": "objection",
+            "got": "objection"
+          },
+          {
+            "reply": "Good timing honestly. Yes please send the forecast, I can export sales from Shopify tonight.",
+            "expected": "interested",
+            "got": "interested"
+          },
+          {
+            "reply": "We are in the middle of opening the Kochi shop. Write to me again in May.",
+            "expected": "not_now",
+            "got": "not_now"
+          },
+          {
+            "reply": "I don't look after stock any more. Please speak to Leena, our operations lead.",
+            "expected": "referral",
+            "got": "referral"
+          },
+          {
+            "reply": "No thanks, we're all set.",
+            "expected": "not_interested",
+            "got": "not_interested"
+          },
+          {
+            "reply": "Take me off your list please.",
+            "expected": "unsubscribe",
+            "got": "unsubscribe"
+          },
+          {
+            "reply": "I am out of the office until 14 January with limited access to email. For urgent matters contact the IT helpdesk.",
+            "expected": "out_of_office",
+            "got": "out_of_office"
+          },
+          {
+            "reply": "We tried a forecasting tool two years ago and the numbers were rubbish. Why would yours be any better?",
+            "expected": "objection",
+            "got": "objection"
+          },
+          {
+            "reply": "Interesting, but I need to check with the owner first. Could you send something short I can forward?",
+            "expected": "interested",
+            "got": "question"
+          }
+        ]
+      }
+    }
+  ],
+  "inference_log": [
+    {
+      "id": 1,
+      "task": "business_profile",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 607,
+      "output_tokens": 302,
+      "seconds": 30.53,
+      "tokens_per_second": 10.0,
+      "offline": 1,
+      "created_at": "2026-12-26 16:01:25"
+    },
+    {
+      "id": 2,
+      "task": "ideal_customer",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 709,
+      "output_tokens": 302,
+      "seconds": 31.18,
+      "tokens_per_second": 10.0,
+      "offline": 1,
+      "created_at": "2026-12-26 16:01:56"
+    },
+    {
+      "id": 3,
+      "task": "research",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 625,
+      "output_tokens": 380,
+      "seconds": 36.94,
+      "tokens_per_second": 10.6,
+      "offline": 1,
+      "created_at": "2026-12-26 16:03:13"
+    },
+    {
+      "id": 4,
+      "task": "research",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 499,
+      "output_tokens": 364,
+      "seconds": 39.62,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:03:53"
+    },
+    {
+      "id": 5,
+      "task": "buying_signals",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 869,
+      "output_tokens": 173,
+      "seconds": 18.73,
+      "tokens_per_second": 9.9,
+      "offline": 1,
+      "created_at": "2026-12-26 16:04:12"
+    },
+    {
+      "id": 6,
+      "task": "buying_signals",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 743,
+      "output_tokens": 6,
+      "seconds": 8.77,
+      "tokens_per_second": 12.7,
+      "offline": 1,
+      "created_at": "2026-12-26 16:04:21"
+    },
+    {
+      "id": 7,
+      "task": "problem_statement",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 835,
+      "output_tokens": 129,
+      "seconds": 24.12,
+      "tokens_per_second": 9.9,
+      "offline": 1,
+      "created_at": "2026-12-26 16:04:45"
+    },
+    {
+      "id": 8,
+      "task": "problem_statement",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 568,
+      "output_tokens": 115,
+      "seconds": 16.15,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:05:01"
+    },
+    {
+      "id": 9,
+      "task": "email",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 630,
+      "output_tokens": 93,
+      "seconds": 13.39,
+      "tokens_per_second": 10.2,
+      "offline": 1,
+      "created_at": "2026-12-26 16:05:15"
+    },
+    {
+      "id": 10,
+      "task": "prospect_score",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 876,
+      "output_tokens": 90,
+      "seconds": 21.39,
+      "tokens_per_second": 9.7,
+      "offline": 1,
+      "created_at": "2026-12-26 16:05:36"
+    },
+    {
+      "id": 11,
+      "task": "prospect_score",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 612,
+      "output_tokens": 59,
+      "seconds": 11.07,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:05:48"
+    },
+    {
+      "id": 12,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 623,
+      "output_tokens": 109,
+      "seconds": 15.72,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:06:04"
+    },
+    {
+      "id": 13,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 619,
+      "output_tokens": 94,
+      "seconds": 14.81,
+      "tokens_per_second": 9.6,
+      "offline": 1,
+      "created_at": "2026-12-26 16:06:19"
+    },
+    {
+      "id": 14,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 622,
+      "output_tokens": 84,
+      "seconds": 13.03,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:06:32"
+    },
+    {
+      "id": 15,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 626,
+      "output_tokens": 111,
+      "seconds": 15.64,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:06:47"
+    },
+    {
+      "id": 16,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 711,
+      "output_tokens": 117,
+      "seconds": 18.49,
+      "tokens_per_second": 10.2,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:06"
+    },
+    {
+      "id": 17,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 632,
+      "output_tokens": 115,
+      "seconds": 11.3,
+      "tokens_per_second": 10.5,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:17"
+    },
+    {
+      "id": 18,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 632,
+      "output_tokens": 108,
+      "seconds": 10.77,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:28"
+    },
+    {
+      "id": 19,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 621,
+      "output_tokens": 61,
+      "seconds": 6.27,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:35"
+    },
+    {
+      "id": 20,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 610,
+      "output_tokens": 51,
+      "seconds": 9.81,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:45"
+    },
+    {
+      "id": 21,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 629,
+      "output_tokens": 70,
+      "seconds": 11.74,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:07:56"
+    },
+    {
+      "id": 22,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 714,
+      "output_tokens": 110,
+      "seconds": 15.81,
+      "tokens_per_second": 10.2,
+      "offline": 1,
+      "created_at": "2026-12-26 16:08:12"
+    },
+    {
+      "id": 23,
+      "task": "reply_classification",
+      "model": "qwen3:4b-instruct",
+      "endpoint": "http://127.0.0.1:11434/api/chat",
+      "status": "ok",
+      "prompt_tokens": 624,
+      "output_tokens": 126,
+      "seconds": 17.13,
+      "tokens_per_second": 10.4,
+      "offline": 1,
+      "created_at": "2026-12-26 16:08:30"
+    }
+  ]
+}

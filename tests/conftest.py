@@ -1,69 +1,58 @@
-"""Shared test setup.
+import pytest
 
-Brain's Claude path checks the installed CLI's ``--help`` before sending a
-prompt (sellbird/claude_runtime.py). Unit tests stub the subprocess itself, so
-they also get a stand-in CLI here: found as plain ``claude``, with a help
-text listing every isolation flag. Tests of the check itself override these,
-and ``@pytest.mark.real_claude_cli`` tests use the real installed CLI. This
-lives in tests/ only; the shipped package has no way to skip the check.
-"""
-
-import os
-
-# An exported SELLBIRD_HOME (manual checks) must not move the home that
-# sellbird.paths resolves at import, so drop it before any sellbird import.
-# Tests that need it pass env= to resolve_home or use monkeypatch.
-os.environ.pop("SELLBIRD_HOME", None)
-
-import pytest  # noqa: E402
-
-from sellbird import claude_runtime  # noqa: E402
-
-FAKE_HELP = "\n".join(f"  {flag} <value>   test" for flag in claude_runtime.REQUIRED_FLAGS)
-
-
-def pytest_configure(config):
-    config.addinivalue_line(
-        "markers", "real_claude_cli: runs the installed Claude CLI (no stand-in)")
+from harvey import db, jobs, netguard, samples
+from harvey.llm import brain, embeddings
 
 
 @pytest.fixture(autouse=True)
-def _private_dashboard_token(tmp_path_factory):
-    """Never create or read the checkout's real data/dashboard-token."""
-    import sellbird.dashboard as dash
-
-    dash.token_store.configure(tmp_path_factory.mktemp("token") / "dashboard-token")
-    yield
-    dash.token_store.configure(dash.TOKEN_FILE)
-
-
-@pytest.fixture(autouse=True)
-def _stand_in_claude_cli(request, monkeypatch):
-    claude_runtime.clear_cache()
-    if request.node.get_closest_marker("real_claude_cli"):
-        yield
-        claude_runtime.clear_cache()
-        return
-    monkeypatch.setattr(claude_runtime, "find_claude", lambda env=None: "claude")
-    monkeypatch.setattr(claude_runtime, "_probe_help", lambda exe: FAKE_HELP)
-    yield
-    claude_runtime.clear_cache()
+def home(tmp_path, monkeypatch):
+    """Each test gets its own empty database and no saved settings."""
+    monkeypatch.setenv("HARVEY_HOME", str(tmp_path))
+    for name in ("OLLAMA_URL", "HARVEY_MODEL", "HARVEY_OFFLINE"):
+        monkeypatch.delenv(name, raising=False)
+    db.init()
+    jobs._stop.clear()
+    yield tmp_path
+    netguard.set_offline(False)
+    netguard.clear()
 
 
-import sellbird.humanize  # noqa: E402
+@pytest.fixture
+def demo():
+    samples.load()
+    return {"product": db.row("SELECT * FROM products WHERE name = 'FrontDesk'"),
+            "prospect": db.row("SELECT * FROM prospects WHERE name LIKE 'Brightsmile%'")}
 
 
-@pytest.fixture(autouse=True)
-def _no_installed_humanizer(monkeypatch, tmp_path):
-    """Tests never pick up the operator's real ~/.claude Humanizer skill."""
-    monkeypatch.setattr(sellbird.humanize, "SKILL_PATH", tmp_path / "no-humanizer.md")
+@pytest.fixture
+def no_embeddings(monkeypatch):
+    """Word overlap instead of the real model, to keep unit tests quick."""
+    def overlap(query, texts):
+        words = set(query.lower().split())
+        return [len(words & set(t.lower().split())) / max(1, len(t.split())) for t in texts]
+    monkeypatch.setattr(embeddings, "similarity", overlap)
 
 
-# Every CLI command seeds the home folder first (sellbird.home). Tests that
-# call cli.main() would create the checkout's data/, so seeding is a no-op
-# here; tests of seeding itself call the real function.
-@pytest.fixture(autouse=True)
-def _no_home_seeding(monkeypatch):
-    import sellbird.home
+@pytest.fixture
+def fake_model(monkeypatch):
+    """Stands in for brain.think. Queue answers per task; prompts are kept."""
+    class Fake:
+        def __init__(self):
+            self.answers, self.prompts = {}, []
 
-    monkeypatch.setattr(sellbird.home, "seed_home", lambda home, source: [])
+        def think(self, task, system, prompt, schema, **options):
+            self.prompts.append((task, prompt))
+            answer = self.answers[task]
+            return (answer.pop(0) if isinstance(answer, list) else dict(answer)), None
+    fake = Fake()
+    monkeypatch.setattr(brain, "think", fake.think)
+    return fake
+
+
+ICP = {
+    "summary": "Independent clinics", "industries": ["Dental clinic", "Physiotherapy clinic"],
+    "min_employees": 5, "max_employees": 50, "buyer_roles": ["Practice owner"],
+    "pains": ["phone lines are busy", "missed appointments"], "disqualifiers": ["hospitals"],
+    "signal_priority": {"HIRING": 3, "EXPANSION": 3, "MANUAL_WORK": 3, "PAIN": 3,
+                        "ALREADY_SOLVED": 3},
+}
