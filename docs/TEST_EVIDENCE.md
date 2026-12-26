@@ -12,13 +12,13 @@ Everything here was recorded on 26 December 2026 on a Windows 11 laptop: Intel i
 | Steps passed | 8 of 8 | 8 of 8 | 8 of 8 |
 | Local model calls | 23 | 23 | 23 |
 | Outside connections | 0 | 0 | 0 |
-| Good-fit prospect | Brightsmile Dental Studio, 96 | Brightsmile Dental Studio, 91 | Kesar & Co. Home Textiles, 89 |
-| Poor-fit prospect | Harbour Legal Associates, 11 | Harbour Legal Associates, 16 | Harbour Legal Associates, 22 |
+| Good-fit prospect | Brightsmile Dental Studio, 91 | Brightsmile Dental Studio, 91 | Kesar & Co. Home Textiles, 89 |
+| Poor-fit prospect | Harbour Legal Associates, 21 | Harbour Legal Associates, 16 | Harbour Legal Associates, 22 |
 | Replies matching their label | 10 of 12 | 10 of 12 | 10 of 12 |
-| Total time | 7 min 7 s | 7 min 38 s | 7 min 35 s |
+| Total time | 7 min 24 s | 7 min 38 s | 7 min 35 s |
 | Full report | [JSON](../evidence/wifi-off/offline-test-frontdesk.json) | [JSON](../evidence/offline-test-frontdesk.json) | [JSON](../evidence/offline-test-stockpilot.json) |
 
-The first run is the real test: the laptop's Wi-Fi was off, and the report records that under `internet_at_start`. In the other two the laptop was connected and Harvey blocked its own process. Scores move by a few points between runs because the model's answers vary.
+The first run is the real test, and the one in the demo video: the laptop's Wi-Fi was off, and the report records that under `internet_at_start`. In the other two the laptop was connected and Harvey blocked its own process. Scores move by a few points between runs because the model's answers vary.
 
 The two replies it got wrong are the same every time: "This sounds useful... How does the two week test work?" and "Interesting, but I need to check with the owner first. Could you send something short I can forward?" The labels say interested. The model says question.
 

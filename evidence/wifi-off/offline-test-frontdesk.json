@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "ran_at": "2026-12-26 22:13",
+  "ran_at": "2026-12-26 22:57",
   "internet_at_start": "disconnected",
   "block_verified": true,
   "outside_connections": [],
@@ -13,18 +13,18 @@
     "threads": 20,
     "ram_gb": 15.7,
     "gpus": [],
-    "ram_free_gb": 3.5
+    "ram_free_gb": 2.7
   },
   "steps": [
     {
       "step": "1. Business profile",
       "ok": true,
-      "seconds": 37.4,
+      "seconds": 37.9,
       "error": "",
       "output": {
-        "customers": "Independent clinics, salons, and shops with one to ten locations that previously relied on phone calls, paper registers, and Excel.",
+        "customers": "Independent clinics, salons, and shops with 1 to 10 locations that previously relied on phone calls, paper registers, and Excel.",
         "differentiators": [
-          "Set everything up ourselves within a week",
+          "Set everything up ourselves in a week",
           "Real person answers support on WhatsApp 8am–9pm",
           "No long contracts — monthly, cancel anytime",
           "No jargon, direct and friendly tone"
@@ -33,18 +33,18 @@
           "Clinics using FrontDesk reported 31% fewer missed appointments after three months",
           "Shops using StockPilot cut stockouts by about a quarter in their first season"
         ],
-        "summary": "Northlane Software is a 14-person startup in Pune that builds simple, focused tools for small businesses without IT departments. We help clinics and shops manage appointments and stock efficiently, using products like FrontDesk and StockPilot. FrontDesk helps clinics and salons reduce missed appointments by letting patients book, move, or cancel appointments anytime via a link on their website or WhatsApp, with automated reminders and waiting list fills. StockPilot helps shops predict stockouts and generate purchase orders from sales history, reducing stockouts by about a quarter. Our customers buy because they need simple, fast, and human-supported tools that work without complex setups or long contracts. We are not for hospitals or large chains.",
+        "summary": "Northlane Software builds simple, focused tools for small businesses without IT departments. We help clinics and shops manage appointments and stock efficiently, using tools that work beside their existing systems. FrontDesk helps clinics and salons reduce missed appointments by letting patients book, move, or cancel anytime with automated reminders. StockPilot helps shops predict stockouts and generate purchase orders based on sales history, cutting stockouts by a quarter. Our customers buy because they need reliable, easy-to-use tools without complex setups or long contracts. We stand out with fast onboarding, real-time support, and a no-nonsense, friendly approach.",
         "tone": "Direct and friendly, no jargon.",
         "value_propositions": [
-          "FrontDesk: Reduces missed appointments by letting patients book and cancel anytime with automated reminders",
-          "StockP's: Predicts stockouts and suggests purchase orders based on sales history, cutting stockouts by 25%"
+          "FrontDesk: Patients book and manage appointments anytime via website or WhatsApp, with automatic reminders and waiting list fills",
+          "StockPilot: Predicts stockouts and suggests purchase orders every Monday based on sales history, reducing stockouts by 25%"
         ]
       }
     },
     {
       "step": "2. Product-specific ICP",
       "ok": true,
-      "seconds": 32.3,
+      "seconds": 37.7,
       "error": "",
       "output": {
         "buyer_roles": [
@@ -54,32 +54,32 @@
         ],
         "disqualifiers": [
           "Less than 10 appointments per day",
-          "Already using a full patient records system with appointment management",
+          "Already using a full patient records system with appointment scheduling",
           "Operating a single location with under 15 appointments daily",
-          "No intention to scale or expand operations"
+          "Planning to close or sell the business in the next 6 months"
         ],
         "industries": [
-          "Dentistry",
+          "Dental Clinic",
           "Spa",
           "Hair Salon",
-          "Physical Therapy",
-          "Massage Therapy",
-          "Optometry"
+          "Physical Therapy Clinic",
+          "Aesthetic Clinic"
         ],
-        "max_employees": 20,
+        "max_employees": 50,
         "min_employees": 5,
         "pains": [
-          "Patients forget appointments and show up late",
-          "Staff spends hours managing bookings by phone or spreadsheet",
-          "Cancelled slots go unused and lost revenue",
-          "No automated reminders or waiting list management"
+          "Patients miss appointments due to no reminders",
+          "Manual booking via phone or spreadsheets",
+          "Wasted time managing cancellations and rescheduling",
+          "No way to fill empty slots from a waiting list",
+          "Inconsistent booking times across locations"
         ],
         "signal_priority": {
-          "AD_SPEND": 2,
-          "ALREADY_SOLVED": 3,
+          "AD_SPEND": 3,
+          "ALREADY_SOLVED": 2,
           "CLOSING": 3,
           "COST_CUTTING": 1,
-          "DEADLINE": 1,
+          "DEADLINE": 2,
           "EXPANSION": 3,
           "FUNDING": 1,
           "HIRING": 2,
@@ -88,43 +88,43 @@
           "PAIN": 3,
           "TOOL_CHANGE": 2
         },
-        "summary": "The ideal customer is a mid-sized dental or spa clinic with 5–20 employees that sees 15+ daily appointments and currently manages bookings manually, needing a reliable, automated system to reduce no-shows and improve patient flow."
+        "summary": "The ideal customer is a mid-sized dental or aesthetic clinic with 15–50 employees that manages 15+ daily appointments and currently relies on spreadsheets or phone calls to book and manage patient visits. They need FrontDesk to automate appointment booking, send automated reminders, and efficiently fill empty slots from a waiting list, reducing no-shows and saving staff time."
       }
     },
     {
       "step": "3. Prospect research from saved pages",
       "ok": true,
-      "seconds": 72.6,
+      "seconds": 74.5,
       "error": "",
       "output": {
         "Brightsmile Dental Studio": {
-          "how_they_work_today": "Patients currently book appointments by calling between 10am and 6pm, and if the line is busy, they leave a message for a callback. The front desk handles appointment registration and patient reminders manually.",
-          "overview": "Brightsmile Dental Studio is a dental clinic in Pune offering family and cosmetic dentistry, including root canals, crowns, clear aligners, and teeth whitening, serving around 45 patients daily.",
+          "how_they_work_today": "Patients currently book appointments by calling between 10am and 6pm, and if the line is busy, they leave a message for a callback. The front desk handles appointment registration and reminders manually, with a dedicated staff member being hired for this role.",
+          "overview": "Brightsmile Dental Studio is a dental clinic in Pune offering family and cosmetic dentistry, including root canals, crowns, clear aligners, and teeth whitening, serving around 45 patients daily and planning to expand with a new clinic.",
           "unknowns": [
-            "Do they have any existing patient management software or digital tools for appointment tracking?",
+            "Do they currently use any patient management software or appointment tracking tools?",
             "What is the current process for managing patient reminders and handling cancellations?",
-            "How do they currently handle the appointment waiting list when slots are cancelled?"
+            "How would the front desk executive currently manage appointment flow and patient follow-ups?"
           ],
           "useful_facts": [
             {
               "evidence_id": "E1",
-              "why_it_matters": "Identifies the company and confirms it is a dental clinic in Pune, relevant for targeting the right industry segment."
+              "why_it_matters": "Identifies the company and location, establishing context for the sale."
             },
             {
               "evidence_id": "E2",
-              "why_it_matters": "Provides background on the clinic's services and history, showing established operations and patient volume."
+              "why_it_matters": "Highlights the clinic's long-standing presence and service scope, indicating reliability and patient trust."
             },
             {
               "evidence_id": "E3",
-              "why_it_matters": "Confirms high patient volume (45 patients/day), which aligns with FrontDesk's ideal use case of 15+ daily appointments."
+              "why_it_matters": "Shows high daily patient volume (45), which aligns with FrontDesk's best use case of 15+ daily appointments."
             },
             {
               "evidence_id": "E4",
-              "why_it_matters": "Shows current booking method (phone calls), highlighting a gap that FrontDesk can fill with online booking."
+              "why_it_matters": "Shows current booking method (phone calls), which FrontDesk would replace with online booking."
             },
             {
               "evidence_id": "E5",
-              "why_it_matters": "Indicates a current pain point (busy lines), reinforcing the need for an alternative booking method."
+              "why_it_matters": "Confirms the current process of leaving messages when busy, indicating inefficiency that FrontDesk can solve."
             }
           ],
           "evidence": [
@@ -201,29 +201,29 @@
           ]
         },
         "Harbour Legal Associates": {
-          "how_they_work_today": "Harbour Legal Associates handles client intake through referrals and personal arrangements by their partner's assistant, with no online appointment booking system currently in place.",
-          "overview": "Harbour Legal Associates is a law firm in Chennai with 26 employees that specializes in advising exporters and freight companies on shipping, customs, and commercial disputes.",
+          "how_they_work_today": "Harbour Legal Associates handles client intake through referrals and personal meetings arranged by the partner's assistant, with no online booking or appointment management system in place.",
+          "overview": "Harbour Legal Associates is a law firm in Chennai with 26 employees that specializes in advising exporters and freight companies on shipping, customs, and commercial disputes, and has a long history of litigation in the Madras High Court.",
           "unknowns": [
-            "Do they have a patient or client booking process currently?",
-            "Is there a need for appointment automation in their workflow?",
-            "Do they use any existing digital tools for scheduling or client management?"
+            "Do they have any digital tools for managing appointments or client scheduling?",
+            "Is there a process for handling client follow-ups or reminders?",
+            "Do they currently use any online presence or digital tools for client communication?"
           ],
           "useful_facts": [
             {
               "evidence_id": "E1",
-              "why_it_matters": "Shows their expertise in a niche area, which may help position FrontDesk as a solution for service-based firms with high client volume."
+              "why_it_matters": "Shows their expertise in a niche area, which may align with a client needing appointment management for service delivery."
             },
             {
               "evidence_id": "E2",
-              "why_it_matters": "Demonstrates long-standing experience and credibility, which can be used to build trust in a new digital tool."
+              "why_it_matters": "Demonstrates credibility and experience, which can be used to build trust in a sales pitch."
             },
             {
               "evidence_id": "E3",
-              "why_it_matters": "Indicates that client onboarding is handled manually, suggesting a gap that FrontDesk could fill with automated booking."
+              "why_it_matters": "Highlights a current client onboarding process that could be improved with automated booking."
             },
             {
               "evidence_id": "E5",
-              "why_it_matters": "Confirms there is no current online booking system, making FrontDesk a direct solution to their operational need."
+              "why_it_matters": "Confirms there is no existing online booking system, making FrontDesk a clear fit for their needs."
             }
           ],
           "evidence": [
@@ -259,14 +259,14 @@
     {
       "step": "4. Buying-signal classification",
       "ok": true,
-      "seconds": 32.5,
+      "seconds": 35.3,
       "error": "",
       "output": {
         "Brightsmile Dental Studio": {
           "signals": [
             {
               "evidence_id": "E10",
-              "reason": "Brightsmile is expanding with a new clinic in Baner, which will increase appointment volume and likely require more efficient booking tools like FrontDesk.",
+              "reason": "Brightsmile is expanding with a new clinic in Baner, which will increase appointment volume and the need for efficient booking tools like FrontDesk.",
               "strength": 3,
               "type": "EXPANSION",
               "found_by": "model",
@@ -284,7 +284,7 @@
             },
             {
               "evidence_id": "E6",
-              "reason": "The clinic reports long wait times on Monday mornings, showing a pain point that online booking could alleviate.",
+              "reason": "The clinic admits long wait times on Monday mornings, showing a clear pain point that online booking could alleviate.",
               "strength": 2,
               "type": "PAIN",
               "found_by": "model",
@@ -310,39 +310,39 @@
     {
       "step": "5. Problem statements",
       "ok": true,
-      "seconds": 35.5,
+      "seconds": 38.7,
       "error": "",
       "output": {
         "Brightsmile Dental Studio": {
           "confidence": "high",
-          "consequence": "They lose revenue because cancelled slots go unused and lost revenue.",
+          "consequence": "They lose patients due to long waits on Monday mornings and rely on manual call handling, which is inefficient and inconsistent.",
           "evidence_ids": [
             "E4",
             "E5",
             "E6"
           ],
-          "how_we_help": "Patients book, move or cancel from a link on the website or WhatsApp, at any hour. Sends reminders automatically and fills cancelled slots from a waiting list.",
-          "problem": "Patients forget appointments and show up late; Staff spends hours managing bookings by phone or spreadsheet; Cancelled slots go unused and lost revenue; No automated reminders or waiting list management"
+          "how_we_help": "Patients book, move or cancel from a link on the website or WhatsApp at any hour, and FrontDesk sends reminders automatically and fills cancelled slots from a waiting list.",
+          "problem": "Brightsmile Dental Studio has a manual appointment booking process that leads to long waits on Monday mornings and inconsistent booking times across locations."
         },
         "Harbour Legal Associates": {
           "confidence": "low",
-          "consequence": "They lose revenue from cancelled slots that go unused and lost opportunities due to no automated reminders or waiting list management.",
+          "consequence": "They lose potential clients due to missed appointments and inconsistent booking times across locations.",
           "evidence_ids": [
             "E5"
           ],
           "how_we_help": "Patients book, move or cancel from a link on the website or WhatsApp, at any hour. Sends reminders automatically and fills cancelled slots from a waiting list.",
-          "problem": "Harbour Legal Associates does not have an online booking link or widget, indicating they lack a system to manage patient appointments efficiently."
+          "problem": "Harbour Legal Associates does not have an online appointment booking system, as no such link or widget was found in their website code."
         }
       }
     },
     {
       "step": "6. Personalised email",
       "ok": true,
-      "seconds": 17.5,
+      "seconds": 16.8,
       "error": "",
       "output": {
-        "subject": "A free booking page for brightsmile",
-        "body": "Hi Meera,\n\nWe saw that you often get calls during busy hours and have to manage appointments by phone.\nThat likely costs you lost revenue from unused slots.\n\nFrontDesk lets patients book move or cancel from a link on your website or WhatsApp at any time.\nIt sends reminders and fills cancelled slots from a waiting list.\n\nWould you like a free booking page set up with your services and hours for two weeks?\n\nRiya\nNorthlane Software",
+        "subject": "Monday morning waits",
+        "body": "Hi Meera,\n\nWe saw that patients need to call between 10am and 6pm and often face long waits on Monday mornings.\nThat likely costs them patients and time.\nWe help clinics like yours with FrontDesk, an online booking tool that works beside your records system.\nWould you like a free two-week booking page set up with your services and hours?\n\nRiya\nNorthlane Software",
         "issues": [],
         "attempts": 1
       }
@@ -350,24 +350,24 @@
     {
       "step": "7. Prospect scoring",
       "ok": true,
-      "seconds": 39.0,
+      "seconds": 37.3,
       "error": "",
       "output": {
         "Brightsmile Dental Studio": {
-          "total": 96,
+          "total": 91,
           "tier": "hot",
           "parts": [
             {
               "name": "Industry",
               "points": 20,
               "max": 20,
-              "note": "closest to \"Dentistry\""
+              "note": "closest to \"Dental Clinic\""
             },
             {
               "name": "Company size",
               "points": 10,
               "max": 10,
-              "note": "18 people, inside 5 to 20"
+              "note": "18 people, inside 5 to 50"
             },
             {
               "name": "Contact",
@@ -383,29 +383,29 @@
             },
             {
               "name": "Model's judgement",
-              "points": 25,
+              "points": 20,
               "max": 25,
-              "note": "Brightsmile sees over 15 daily appointments, is expanding, hires a front desk executive for appointment management, and currently manages bookings manually—making them a strong fit for FrontDesk's automated, scalable appointment system with waiting list and reminders."
+              "note": "Brightsmile Dental Studio sees 45 patients a day, operates a mid-sized clinic with 18 employees, and has a manual booking process causing long waits—making it a strong fit for FrontDesk's automation and reminder features, especially as they expand and hire a front desk executive."
             }
           ],
           "provisional": false,
-          "against": "The evidence shows Brightsmile sees 45 patients a day, which exceeds the 15+ daily appointments threshold, and they are expanding operations, suggesting a strong need for scalable appointment management. However, no online booking link or widget exists on their site, and there is no mention of current appointment system usage or digital workflow—this is unknown and could indicate a gap in digital readiness."
+          "against": "No online booking link or widget was found in the page code, and there is no evidence of existing patient records system usage or digital appointment management, making it unknown whether they are already using a full patient records system."
         },
         "Harbour Legal Associates": {
-          "total": 11,
+          "total": 21,
           "tier": "low",
           "parts": [
             {
               "name": "Industry",
               "points": 3,
               "max": 20,
-              "note": "closest to \"Dentistry\""
+              "note": "closest to \"Spa\""
             },
             {
               "name": "Company size",
-              "points": 5,
+              "points": 10,
               "max": 10,
-              "note": "26 people, just outside 5 to 20"
+              "note": "26 people, inside 5 to 50"
             },
             {
               "name": "Contact",
@@ -421,20 +421,20 @@
             },
             {
               "name": "Model's judgement",
-              "points": 0,
+              "points": 5,
               "max": 25,
-              "note": "They may have a need for appointment management, but there is no evidence of current manual booking processes or daily appointment volume exceeding 15, and no indication of a need for automated booking or reminders."
+              "note": "They may benefit from automated appointment booking if they receive new clients via referrals and need to streamline scheduling, though this is not confirmed by evidence."
             }
           ],
           "provisional": false,
-          "against": "No evidence of appointment booking needs; no online booking link or widget found; law firm operations are not aligned with the product's ideal use case of clinics or spas with daily appointment volume."
+          "against": "No evidence of an online booking need; no mention of appointment scheduling or patient flow; website lacks any booking widget or link; no signal indicating a current pain point related to appointment management."
         }
       }
     },
     {
       "step": "8. Reply classification",
       "ok": true,
-      "seconds": 159.9,
+      "seconds": 166.3,
       "error": "",
       "output": {
         "correct": 10,
@@ -512,11 +512,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 607,
-      "output_tokens": 330,
-      "seconds": 37.35,
-      "tokens_per_second": 12.6,
+      "output_tokens": 322,
+      "seconds": 37.88,
+      "tokens_per_second": 11.9,
       "offline": 1,
-      "created_at": "2026-12-26 16:37:18"
+      "created_at": "2026-12-26 17:20:41"
     },
     {
       "id": 2,
@@ -525,11 +525,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 698,
-      "output_tokens": 313,
-      "seconds": 32.29,
-      "tokens_per_second": 12.2,
+      "output_tokens": 355,
+      "seconds": 37.63,
+      "tokens_per_second": 11.6,
       "offline": 1,
-      "created_at": "2026-12-26 16:37:51"
+      "created_at": "2026-12-26 17:21:18"
     },
     {
       "id": 3,
@@ -538,11 +538,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 684,
-      "output_tokens": 349,
-      "seconds": 35.1,
-      "tokens_per_second": 12.3,
+      "output_tokens": 348,
+      "seconds": 37.08,
+      "tokens_per_second": 11.6,
       "offline": 1,
-      "created_at": "2026-12-26 16:38:38"
+      "created_at": "2026-12-26 17:22:05"
     },
     {
       "id": 4,
@@ -551,11 +551,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 488,
-      "output_tokens": 284,
-      "seconds": 25.75,
-      "tokens_per_second": 12.6,
+      "output_tokens": 285,
+      "seconds": 27.57,
+      "tokens_per_second": 11.8,
       "offline": 1,
-      "created_at": "2026-12-26 16:39:03"
+      "created_at": "2026-12-26 17:22:33"
     },
     {
       "id": 5,
@@ -564,11 +564,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 929,
-      "output_tokens": 161,
-      "seconds": 25.58,
-      "tokens_per_second": 11.6,
+      "output_tokens": 162,
+      "seconds": 27.76,
+      "tokens_per_second": 10.7,
       "offline": 1,
-      "created_at": "2026-12-26 16:39:29"
+      "created_at": "2026-12-26 17:23:01"
     },
     {
       "id": 6,
@@ -578,10 +578,10 @@
       "status": "ok",
       "prompt_tokens": 733,
       "output_tokens": 6,
-      "seconds": 6.85,
-      "tokens_per_second": 14.8,
+      "seconds": 7.52,
+      "tokens_per_second": 13.6,
       "offline": 1,
-      "created_at": "2026-12-26 16:39:36"
+      "created_at": "2026-12-26 17:23:08"
     },
     {
       "id": 7,
@@ -589,12 +589,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 865,
-      "output_tokens": 120,
-      "seconds": 21.75,
-      "tokens_per_second": 11.5,
+      "prompt_tokens": 874,
+      "output_tokens": 125,
+      "seconds": 24.48,
+      "tokens_per_second": 10.6,
       "offline": 1,
-      "created_at": "2026-12-26 16:39:58"
+      "created_at": "2026-12-26 17:23:33"
     },
     {
       "id": 8,
@@ -602,12 +602,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 557,
-      "output_tokens": 113,
-      "seconds": 13.68,
-      "tokens_per_second": 11.9,
+      "prompt_tokens": 566,
+      "output_tokens": 107,
+      "seconds": 14.14,
+      "tokens_per_second": 11.1,
       "offline": 1,
-      "created_at": "2026-12-26 16:40:11"
+      "created_at": "2026-12-26 17:23:47"
     },
     {
       "id": 9,
@@ -615,12 +615,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 601,
-      "output_tokens": 108,
-      "seconds": 17.43,
-      "tokens_per_second": 11.8,
+      "prompt_tokens": 605,
+      "output_tokens": 92,
+      "seconds": 16.71,
+      "tokens_per_second": 11.3,
       "offline": 1,
-      "created_at": "2026-12-26 16:40:29"
+      "created_at": "2026-12-26 17:24:04"
     },
     {
       "id": 10,
@@ -628,12 +628,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 901,
-      "output_tokens": 149,
-      "seconds": 26.37,
-      "tokens_per_second": 11.0,
+      "prompt_tokens": 926,
+      "output_tokens": 120,
+      "seconds": 25.05,
+      "tokens_per_second": 10.4,
       "offline": 1,
-      "created_at": "2026-12-26 16:40:55"
+      "created_at": "2026-12-26 17:24:29"
     },
     {
       "id": 11,
@@ -641,12 +641,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 615,
-      "output_tokens": 95,
-      "seconds": 12.48,
-      "tokens_per_second": 11.7,
+      "prompt_tokens": 649,
+      "output_tokens": 83,
+      "seconds": 12.11,
+      "tokens_per_second": 11.2,
       "offline": 1,
-      "created_at": "2026-12-26 16:41:08"
+      "created_at": "2026-12-26 17:24:41"
     },
     {
       "id": 12,
@@ -654,12 +654,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 715,
-      "output_tokens": 108,
-      "seconds": 19.67,
-      "tokens_per_second": 11.4,
+      "prompt_tokens": 707,
+      "output_tokens": 105,
+      "seconds": 19.89,
+      "tokens_per_second": 10.9,
       "offline": 1,
-      "created_at": "2026-12-26 16:41:28"
+      "created_at": "2026-12-26 17:25:01"
     },
     {
       "id": 13,
@@ -667,12 +667,12 @@
       "model": "qwen3:4b-instruct",
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
-      "prompt_tokens": 711,
-      "output_tokens": 87,
-      "seconds": 11.71,
-      "tokens_per_second": 11.5,
+      "prompt_tokens": 703,
+      "output_tokens": 97,
+      "seconds": 13.13,
+      "tokens_per_second": 10.9,
       "offline": 1,
-      "created_at": "2026-12-26 16:41:39"
+      "created_at": "2026-12-26 17:25:14"
     },
     {
       "id": 14,
@@ -682,10 +682,10 @@
       "status": "ok",
       "prompt_tokens": 622,
       "output_tokens": 95,
-      "seconds": 12.56,
-      "tokens_per_second": 11.5,
+      "seconds": 13.04,
+      "tokens_per_second": 11.0,
       "offline": 1,
-      "created_at": "2026-12-26 16:41:52"
+      "created_at": "2026-12-26 17:25:27"
     },
     {
       "id": 15,
@@ -695,10 +695,10 @@
       "status": "ok",
       "prompt_tokens": 626,
       "output_tokens": 111,
-      "seconds": 13.79,
-      "tokens_per_second": 11.6,
+      "seconds": 14.37,
+      "tokens_per_second": 11.0,
       "offline": 1,
-      "created_at": "2026-12-26 16:42:06"
+      "created_at": "2026-12-26 17:25:42"
     },
     {
       "id": 16,
@@ -708,10 +708,10 @@
       "status": "ok",
       "prompt_tokens": 631,
       "output_tokens": 115,
-      "seconds": 15.81,
-      "tokens_per_second": 11.7,
+      "seconds": 16.4,
+      "tokens_per_second": 11.2,
       "offline": 1,
-      "created_at": "2026-12-26 16:42:22"
+      "created_at": "2026-12-26 17:25:58"
     },
     {
       "id": 17,
@@ -720,11 +720,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 632,
-      "output_tokens": 120,
-      "seconds": 14.54,
-      "tokens_per_second": 11.5,
+      "output_tokens": 117,
+      "seconds": 14.87,
+      "tokens_per_second": 11.1,
       "offline": 1,
-      "created_at": "2026-12-26 16:42:36"
+      "created_at": "2026-12-26 17:26:13"
     },
     {
       "id": 18,
@@ -733,11 +733,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 632,
-      "output_tokens": 104,
-      "seconds": 13.09,
-      "tokens_per_second": 11.6,
+      "output_tokens": 99,
+      "seconds": 13.19,
+      "tokens_per_second": 11.1,
       "offline": 1,
-      "created_at": "2026-12-26 16:42:49"
+      "created_at": "2026-12-26 17:26:26"
     },
     {
       "id": 19,
@@ -746,11 +746,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 621,
-      "output_tokens": 74,
-      "seconds": 10.33,
-      "tokens_per_second": 11.6,
+      "output_tokens": 60,
+      "seconds": 9.58,
+      "tokens_per_second": 10.9,
       "offline": 1,
-      "created_at": "2026-12-26 16:43:00"
+      "created_at": "2026-12-26 17:26:36"
     },
     {
       "id": 20,
@@ -760,10 +760,10 @@
       "status": "ok",
       "prompt_tokens": 610,
       "output_tokens": 50,
-      "seconds": 8.31,
-      "tokens_per_second": 11.6,
+      "seconds": 8.65,
+      "tokens_per_second": 11.1,
       "offline": 1,
-      "created_at": "2026-12-26 16:43:08"
+      "created_at": "2026-12-26 17:26:44"
     },
     {
       "id": 21,
@@ -772,11 +772,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 629,
-      "output_tokens": 67,
-      "seconds": 9.9,
-      "tokens_per_second": 11.7,
+      "output_tokens": 71,
+      "seconds": 10.79,
+      "tokens_per_second": 11.0,
       "offline": 1,
-      "created_at": "2026-12-26 16:43:18"
+      "created_at": "2026-12-26 17:26:55"
     },
     {
       "id": 22,
@@ -785,11 +785,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 634,
-      "output_tokens": 120,
-      "seconds": 14.5,
-      "tokens_per_second": 11.6,
+      "output_tokens": 128,
+      "seconds": 15.96,
+      "tokens_per_second": 11.1,
       "offline": 1,
-      "created_at": "2026-12-26 16:43:32"
+      "created_at": "2026-12-26 17:27:11"
     },
     {
       "id": 23,
@@ -798,11 +798,11 @@
       "endpoint": "http://127.0.0.1:11434/api/chat",
       "status": "ok",
       "prompt_tokens": 624,
-      "output_tokens": 130,
-      "seconds": 15.35,
-      "tokens_per_second": 11.6,
+      "output_tokens": 129,
+      "seconds": 16.04,
+      "tokens_per_second": 11.0,
       "offline": 1,
-      "created_at": "2026-12-26 16:43:48"
+      "created_at": "2026-12-26 17:27:27"
     }
   ]
 }

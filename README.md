@@ -6,6 +6,8 @@ The language model runs in [Ollama](https://ollama.com) on your machine. There a
 
 This is a fork of [ethanplusai/harvey](https://github.com/ethanplusai/harvey) (now called Sellbird), which ran on Claude or ChatGPT subscriptions. [What changed](docs/TECHNICAL.md#what-changed-from-the-original) lists the differences.
 
+**Demo video:** [Watch the full workflow and offline test](https://youtu.be/ATTj7LrzCxM)
+
 ## Set it up
 
 You need Python 3.11 or newer, about 6 GB of disk space and 8 GB of RAM (16 GB is more comfortable). A GPU is optional.
